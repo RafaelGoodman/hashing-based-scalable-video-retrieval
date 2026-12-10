@@ -1,0 +1,17 @@
+# Python
+*.pyc
+__pycache__/
+
+# Local data and generated files
+data/fcv_train_feats.h5
+data/fcv_test_feats.h5
+data/fcv_train_labels.mat
+data/fcv_test_labels.mat
+data/fcv_train_names.h5
+data/fcv_test_names.h5
+data/sim_matrix.h5
+
+logs/
+
+# Editor temporary files
+*.swp

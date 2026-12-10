@@ -1,0 +1,7 @@
+topK: 5	map: 0.4645
+topK: 10	map: 0.3612
+topK: 20	map: 0.2912
+topK: 40	map: 0.2393
+topK: 60	map: 0.2130
+topK: 80	map: 0.1951
+topK: 100	map: 0.1812
